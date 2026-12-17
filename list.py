@@ -58,3 +58,6 @@ print(numbers[-5])
 print(numbers[2][4][2])
 print(numbers[3:6:1])
 print(numbers[2][4][1::1])
+a=10
+b=20
+print(a+b)
